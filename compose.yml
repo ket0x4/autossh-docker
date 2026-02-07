@@ -1,0 +1,13 @@
+services:
+  tunnel:
+    build: .
+    restart: always
+    environment:
+      - REMOTE_HOST=SERVERIPORDOMAIN
+      - REMOTE_USER=USERNAME
+      - SSH_KEY_PATH=/root/id_ed25519
+    volumes:
+      - SSH_KEY_PATH:ro
+      - ./ports.txt:/app/ports.txt:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

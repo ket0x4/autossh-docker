@@ -1,0 +1,30 @@
+# VPS_PORT LOCAL_PORT
+
+# Service ports
+# SSH
+2022        22
+# Qbitorrent Web
+2081        8080
+# Jellyfin
+2050        8096
+# HTTP
+2080        80
+# TLS
+2443        443
+# Myst Node UI
+2096        4449
+# Minecraft
+2065        25565
+# Paperless
+2082        8000
+
+# Reserved for future use
+2222        2222
+2223        2223
+2224        2224
+2225        2225
+2226        2226
+2227        2227
+2228        2228
+2229        2229
+2230        2230
